@@ -1,0 +1,7 @@
+README.md
+setup.py
+Setlist/__init__.py
+Setlist.egg-info/PKG-INFO
+Setlist.egg-info/SOURCES.txt
+Setlist.egg-info/dependency_links.txt
+Setlist.egg-info/top_level.txt
