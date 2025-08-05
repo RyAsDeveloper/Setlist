@@ -1,0 +1,2 @@
+# Setlist
+集合を表すset型では形の入れ子が実現できなかったため、UserListクラスを継承したSetlistクラスを作成した。
